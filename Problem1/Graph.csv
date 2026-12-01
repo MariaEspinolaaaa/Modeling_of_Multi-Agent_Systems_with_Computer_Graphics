@@ -1,0 +1,6 @@
+From,To,Probability
+S0,S0,0.7
+S0,S2,0.3
+S1,S0,0.6
+S1,S2,0.4
+S2,S1,1.0
